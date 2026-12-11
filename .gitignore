@@ -1,0 +1,4 @@
+# Local Config & Development
+.env
+node_modules
+dist
