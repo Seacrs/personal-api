@@ -1,4 +1,52 @@
-# Local Config & Development
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files (keep only the example)
 .env
-node_modules
-dist
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Database dumps and backups
+db/dumps/
+*.dump
+*.bak
+*.backup
+
+# Personal seed data (real info stays local)
+db/seed.personal.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# TypeScript cache
+*.tsbuildinfo
