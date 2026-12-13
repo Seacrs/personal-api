@@ -3,6 +3,7 @@ import {
     IsEnum,
     IsInt,
     IsNotEmpty,
+    IsOptional,
     IsString,
     Max,
     Min,
@@ -27,6 +28,10 @@ class EnvironmentVariables {
     @IsString()
     @IsNotEmpty()
     DATABASE_URL!: string;
+
+    @IsOptional()
+    @IsString()
+    CORS_ORIGIN?: string;
 }
 
 export function validate(config: Record<string, unknown>) {
