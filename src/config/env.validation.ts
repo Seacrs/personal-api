@@ -7,6 +7,7 @@ import {
     IsString,
     Max,
     Min,
+    MinLength,
     validateSync,
 } from 'class-validator'
 
@@ -32,6 +33,10 @@ class EnvironmentVariables {
     @IsOptional()
     @IsString()
     CORS_ORIGIN?: string;
+
+    @IsString()
+    @MinLength(32)
+    API_KEY!: string
 }
 
 export function validate(config: Record<string, unknown>) {
